@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Amor de Patas</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #fff;
+    }
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #000;
+        font-weight: bold;
+    }
+    img {
+        margin: 10px;
+        border-radius: 10px;
+    }
+    form {
+        margin-top: 20px;
+    }
+    footer {
+        background-color: #f7b2b7;
+        padding: 10px;
+        margin-top: 30px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+  <h1>Cadastro de Voluntários ou Adotantes</h1>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="cadastro.html">Cadastro</a>
+    </nav>
+
+    <div style="text-align: center; margin-bottom: 20px;">
+        <img src="img/imagem6.webp" alt="Animais Adoção e Voluntarios" width="250">
+        <img src="img/imagem7.webp" alt="Animais Adição e Voluntarios" width="250">
+    </div>
+    
+    <form>
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            <label>Nome Completo:</label>
+            <input type="text" required><br><br>
+
+            <label>E-mail:</label>
+            <input type="email" required><br><br>
+
+            <label>CPF:</label>
+            <input type="text" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" required><br><br>
+
+            <label>Telefone:</label>
+            <input type="tel" placeholder="(00)00000-0000" required><br><br>
+
+            <label>Data de Nascimento:</label>
+            <input type="date" required><br><br>
+
+            <label>Endereço:</label>
+            <input type="text" required><br><br>
+
+            <label>CEP:</label>
+            <input type="text" placeholder="00000-000" required><br><br>
+
+            <label>Cidade:</label>
+            <input type="text" required><br><br>
+
+            <label>Estado</label>
+            <input type="text" maxlength="2" required><br><br>
+</fieldset>
+
+<br>
+<input type="submit" value="Enviar Cadastro">
+</form>
+
+<footer>
+    2025 Amor de Patas
+</footer>    
+</body>
+</html>
