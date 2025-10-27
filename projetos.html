@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projetos Amor de Patas</title>
+    <link rel="stylesheet" href="css/style.css">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -12,7 +13,7 @@
             background-color: #fff;
         }
         header {
-            background-color: #f7b2b7;
+            background-color: #fff;
             padding: 20px;
         }
         nav a {
@@ -37,31 +38,41 @@
 </head>
 <body>
     <header>
-      <h1> Projetos Amor de Patas</h1>
-      <nav>
-        <a href="index.html">Início</a>
-        <a href="projetos.html">Projetos</a>
-        <a href="cadastro.html">Cadastro</a>
+        <header class="cabecalho">
+          <h1 class="logo">Amor de Patas</h1>
+
+          <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+         <nav class="menu"
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="projetos.html">Projetos</a></li>
+              <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
       </nav>
     </header>
 
-    <h2>Nossos Projetos</h2>
-    <p>Desenvolvemos ações de resgate, feiras de adoção e campanhas de arrecadação para ajudar animais em situação de risco.</p>
+    <section class="início">
+        <h2>Nossos Projetos</h2><br><br>
+        <p>Desenvolvemos ações de resgate, feiras de adoção e campanhas de arrecadação para ajudar animais em situação de risco.</p><br><br>
 
-<h3>Confira alguns momentos de nossos projetos:</h3>    
-<div style="text-align: center;">
-    <img src="img/imagem4.webp" alt="Campanha de Adoção" width="300">
-  <img src="img/imagem5.webp" alt="Campanha de Adoção" width="300">
-</div>
+        <h3>Confira alguns momentos de nossos projetos:</h3>    
+    <div style="text-align: center;">
+        <img src="img/imagem4.webp" alt="Campanha de Adoção" width="300">
+        <img src="img/imagem5.webp" alt="Campanha de Adoção" width="300">
+    </div>
 
-<ul style="text-align: left; display: inline-block; text-align: left;">
-    <li>Feira de Adoção Mensal</li>
-    <li>Campanha de Castração</li>
-    <li>Arrecadação de Ração</li>
-</ul>
+    <ul style="text-align: left; display: inline-block; text-align: left;">
+        <li>Feira de Adoção Mensal</li>
+        <li>Campanha de Castração</li>
+        <li>Arrecadação de Ração</li>
+    </ul>
+    </section>
 
-<footer>
-    2025 Amor de Patas
+<footer class="rodape">
+    <p>2025 Amor de Patas - Todos os direitos reservados</p>
 </footer>    
+
+<script src="js/script.js"></script>
 </body>
 </html>
