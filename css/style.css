@@ -117,4 +117,53 @@ section.início {
     margin-top: 40px;
 }
 
+form {
+    width: 100%
+    max-width: 400px;
+    margin-left: 60px;
+    margin-top: 40px;
+    text-align: :left;
+}
+
+    form label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;  
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+fofrm button {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #d81b60;
+}
+
+section form {
+    text-align: left;
+    align-items: flex-start;
+}
+
+section form label {
+    text-align: left;
+    display: block;
+    width: 100%;
+}
+
 
